@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image Converter — Convert PNG, JPG and WEBP in your browser</title>
+<meta name="description" content="Convert PNG, JPG and WEBP images right in your browser. Compress and resize at the same time. Free, no sign-up, no upload — your files never leave your device.">
+<link rel="canonical" href="https://example.com/">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">Image<span>Shift</span></div>
+    <nav>
+      <a href="/">Converter</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <h1>Convert PNG, JPG and WEBP without uploading anything</h1>
+    <p>Drop an image, pick a format, get the file back. Everything runs inside your browser tab — no server, no account, no watermark.</p>
+  </section>
+
+  <div class="ad-slot">Advertisement</div>
+
+  <section class="card">
+    <div class="drop" id="drop">
+      <strong>Drop an image here, or click to choose</strong>
+      <small>PNG · JPG · WEBP &nbsp;|&nbsp; up to 25&nbsp;MB</small>
+      <input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label for="format">Output format</label>
+        <select id="format">
+          <option value="image/png">PNG</option>
+          <option value="image/jpeg" selected>JPG</option>
+          <option value="image/webp">WEBP</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="quality">Quality — <span id="qualityVal">92</span>%</label>
+        <input type="range" id="quality" min="10" max="100" value="92">
+      </div>
+      <div class="field">
+        <label for="maxSize">Max side (px, optional)</label>
+        <input type="number" id="maxSize" placeholder="e.g. 1920" min="16">
+      </div>
+    </div>
+
+    <button class="primary" id="convert" disabled>Convert</button>
+
+    <div class="result" id="result">
+      <div class="result-inner">
+        <img id="preview" alt="Converted preview">
+        <div class="stat">
+          <div><b id="fileName">output.jpg</b></div>
+          <div><span id="sizeBefore">—</span> → <span id="sizeAfter">—</span>
+            <span class="delta" id="saved"></span></div>
+          <div id="dimensions" style="margin-top:4px;"></div>
+        </div>
+        <a class="download" id="download" download>Download</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-box">
+    <div class="txt">
+      <strong>Need to convert a whole folder?</strong>
+      <small>Batch conversion, files up to 100&nbsp;MB and EXIF preservation are coming in Pro.</small>
+    </div>
+    <button disabled>Coming soon</button>
+  </div>
+
+  <section class="page" style="padding-top:8px;">
+    <h2>Why convert in the browser</h2>
+    <p>Most online converters upload your file to a server, keep it for a while, and sometimes stamp a watermark on the result. This tool does the opposite: the image is decoded, re-encoded and saved entirely inside your tab using the browser's own Canvas engine. Nothing is transmitted, so there is nothing to leak.</p>
+
+    <h2>When to use which format</h2>
+    <ul>
+      <li><b>PNG</b> — lossless, keeps transparency. Best for logos, screenshots and images with text.</li>
+      <li><b>JPG</b> — smallest file for photos. No transparency: transparent areas become white.</li>
+      <li><b>WEBP</b> — usually 25–35% smaller than JPG at the same visual quality. Supported by every modern browser.</li>
+    </ul>
+
+    <h2>Common questions</h2>
+    <div class="faq-item">
+      <h3>Are my images uploaded anywhere?</h3>
+      <p>No. The conversion happens locally in your browser. Open your network tab and you will see no request carrying the image.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Why did my transparent PNG turn white?</h3>
+      <p>JPG has no alpha channel, so transparent pixels have to be filled. White is the safest default. Choose PNG or WEBP if you need to keep transparency.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Is there a file size limit?</h3>
+      <p>25 MB per image in this version. Larger files are limited by your device memory rather than by a server quota.</p>
+    </div>
+  </section>
+
+  <div class="ad-slot">Advertisement</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 ImageShift. All processing happens on your device.</div>
+    <nav>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/assets/convert.js"></script>
+</body>
+</html>

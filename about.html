@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — ImageShift</title>
+<meta name="description" content="ImageShift is a small browser-based image converter built around one rule: your files should never be uploaded to do a simple conversion.">
+<link rel="canonical" href="https://example.com/about.html">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">Image<span>Shift</span></div>
+    <nav>
+      <a href="/">Converter</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap page">
+  <h1>About ImageShift</h1>
+
+  <p>ImageShift does one thing: convert an image from one format to another, quickly, without sending it anywhere.</p>
+
+  <h2>Why this exists</h2>
+  <p>Search for "convert png to jpg" and you get dozens of sites that all do the same thing — upload your file to their server, wait, download the result. Some add a watermark. Some ask you to create an account. A few keep the file longer than they admit.</p>
+  <p>None of that is necessary. Every modern browser already contains the code to decode and re-encode an image. Doing it locally is faster, works offline, and removes the question of what happens to your file after you close the tab.</p>
+
+  <h2>How it works</h2>
+  <p>The page reads your file with the browser's File API, draws it onto a Canvas at the size you asked for, and asks the browser to encode that Canvas into the format you picked. The result is handed back to you as a download. There is no backend involved in the conversion.</p>
+
+  <h2>What is planned</h2>
+  <ul>
+    <li>Batch conversion for folders of images</li>
+    <li>EXIF and colour profile preservation</li>
+    <li>HEIC input for iPhone photos</li>
+    <li>A one-time purchase option instead of a subscription</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Found a bug, or a format that should be supported? Write to <a href="mailto:hello@example.com">hello@example.com</a>.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 ImageShift. All processing happens on your device.</div>
+    <nav>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

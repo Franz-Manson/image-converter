@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — ImageShift image converter</title>
+<meta name="description" content="Answers about browser-based image conversion: privacy, supported formats, transparency, file size limits and quality settings.">
+<link rel="canonical" href="https://example.com/faq.html">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">Image<span>Shift</span></div>
+    <nav>
+      <a href="/">Converter</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap page">
+  <h1>Frequently asked questions</h1>
+
+  <div class="faq-item">
+    <h3>Are my images uploaded to a server?</h3>
+    <p>No. The file is read by your browser, decoded, re-encoded and offered back to you as a download. If you open the network panel while converting, you will see no request that carries the image.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Which formats can I convert between?</h3>
+    <p>Input: PNG, JPG, WEBP. Output: PNG, JPG, WEBP. GIF, HEIC, TIFF and AVIF are not supported in this version.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Why did my transparent PNG get a white background?</h3>
+    <p>JPG has no alpha channel, so every transparent pixel has to be filled with something. White is the least surprising default. Choose PNG or WEBP if transparency matters.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Does converting reduce quality?</h3>
+    <p>PNG is lossless, so nothing changes. JPG and WEBP are lossy: the quality slider controls how much detail is thrown away. At 90 and above the difference is usually invisible; below 70 it becomes obvious on gradients and skin tones.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>What does the "max side" field do?</h3>
+    <p>It scales the longest edge down to the number you enter, keeping the aspect ratio. Leave it empty to keep the original dimensions. It never upscales.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Is there a limit on file size?</h3>
+    <p>25 MB per image. The real ceiling is your device's memory, not a server quota, so a big phone photo converts faster than a 60 MB scan.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Why does nothing happen when I pick a file?</h3>
+    <p>Either the format is not supported (you will see a red message), or the browser is too old to decode it. Chrome, Edge, Firefox and Safari 16+ all work.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Can I use this on my phone?</h3>
+    <p>Yes. The page is responsive and the converter runs in mobile browsers. Very large images may run out of memory on older phones.</p>
+  </div>
+
+  <div class="ad-slot">Advertisement</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 ImageShift. All processing happens on your device.</div>
+    <nav>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
