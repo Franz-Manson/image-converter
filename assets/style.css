@@ -236,3 +236,78 @@ footer nav { display: flex; gap: 16px; flex-wrap: wrap; }
   .result-inner { justify-content: center; }
   .download { margin: 10px auto 0; }
 }
+
+/* ---- 登录状态区 ---- */
+#auth-slot {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 4px;
+  padding-left: 14px;
+  border-left: 1px solid var(--border);
+}
+
+.auth-btn {
+  font: inherit;
+  font-size: 13px;
+  line-height: 1;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .15s, border-color .15s;
+}
+.auth-btn:hover {
+  background: var(--bg);
+  border-color: #d1d5db;
+  text-decoration: none;
+}
+.auth-login {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.auth-login:hover {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: #fff;
+}
+
+.auth-user {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.auth-user img,
+.auth-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex: 0 0 auto;
+}
+.auth-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+}
+.auth-name {
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  #auth-slot { padding-left: 0; border-left: 0; }
+  .auth-name { display: none; }
+}

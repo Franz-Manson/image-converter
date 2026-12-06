@@ -1,0 +1,13 @@
+# Cloudflare Pages 项目配置
+# 作用：声明 Functions 需要的绑定，部署时自动生效，不用去控制台手点。
+
+name = "image-converter"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "."
+
+# D1 数据库绑定。代码里用 env.DB 访问。
+# binding 名字必须是 DB，和 functions 里写的一致。
+[[d1_databases]]
+binding = "DB"
+database_name = "imageshift-auth"
+database_id = "bca76de5-476c-4a27-8569-ba1af6af1df1"
