@@ -365,3 +365,97 @@ footer nav { display: flex; gap: 16px; flex-wrap: wrap; }
 }
 .paid-banner.ok  { background: #ecfdf5; border-color: #a7f3d0; color: #065f46; }
 .paid-banner.bad { background: #fef2f2; border-color: #fecaca; color: #991b1b; }
+
+/* ---- 批量结果列表 ---- */
+.result-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+.dl-all {
+  font: inherit;
+  font-size: 13px;
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  cursor: pointer;
+}
+.dl-all:hover { background: var(--bg); }
+
+.result-list { display: flex; flex-direction: column; }
+
+.result-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+.result-item:last-child { border-bottom: 0; }
+.result-item img {
+  width: 52px;
+  height: 52px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  flex: 0 0 auto;
+  background: #f3f4f6;
+}
+.ri-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+  font-size: 13px;
+  color: var(--muted);
+}
+.ri-info b {
+  color: var(--text);
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ri-dl {
+  flex: 0 0 auto;
+  padding: 7px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+.ri-dl:hover { background: var(--accent-dark); border-color: var(--accent-dark); text-decoration: none; }
+
+/* ---- CTA 内的链接与徽章 ---- */
+.cta-link {
+  flex: 0 0 auto;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+.cta-link:hover { background: var(--accent-dark); text-decoration: none; }
+.cta-badge {
+  flex: 0 0 auto;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #ecfdf5;
+  color: var(--ok);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .result-item img { width: 44px; height: 44px; }
+  .ri-dl { padding: 6px 12px; font-size: 12px; }
+}

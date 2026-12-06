@@ -35,9 +35,9 @@
 
   <section class="card">
     <div class="drop" id="drop">
-      <strong>Drop an image here, or click to choose</strong>
-      <small>PNG · JPG · WEBP &nbsp;|&nbsp; up to 25&nbsp;MB</small>
-      <input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
+      <strong>Drop images here, or click to choose</strong>
+      <small id="dropHint">PNG · JPG · WEBP &nbsp;|&nbsp; up to 25&nbsp;MB each</small>
+      <input type="file" id="file" accept="image/png,image/jpeg,image/webp" multiple hidden>
     </div>
 
     <div class="row">
@@ -62,25 +62,28 @@
     <button class="primary" id="convert" disabled>Convert</button>
 
     <div class="result" id="result">
-      <div class="result-inner">
-        <img id="preview" alt="Converted preview">
-        <div class="stat">
-          <div><b id="fileName">output.jpg</b></div>
-          <div><span id="sizeBefore">—</span> → <span id="sizeAfter">—</span>
-            <span class="delta" id="saved"></span></div>
-          <div id="dimensions" style="margin-top:4px;"></div>
-        </div>
-        <a class="download" id="download" download>Download</a>
+      <div class="result-head">
+        <strong id="resultCount">1 file converted</strong>
+        <button type="button" id="downloadAll" class="dl-all">Download all</button>
       </div>
+      <div class="result-list" id="resultList"></div>
     </div>
   </section>
 
-  <div class="cta-box">
+  <div class="cta-box" id="upgrade-box" hidden>
     <div class="txt">
       <strong>Need to convert a whole folder?</strong>
-      <small>Batch conversion, files up to 100&nbsp;MB and EXIF preservation are coming in Pro.</small>
+      <small>Pro converts up to 20 images at once, accepts files up to 100&nbsp;MB and keeps EXIF.</small>
     </div>
-    <button disabled>Coming soon</button>
+    <a href="/pricing" class="cta-link">Get Pro — $9</a>
+  </div>
+
+  <div class="cta-box" id="pro-box" hidden>
+    <div class="txt">
+      <strong>Pro is active on this account</strong>
+      <small>Drop up to 20 images at once. Everything still runs on your device.</small>
+    </div>
+    <span class="cta-badge">Pro</span>
   </div>
 
   <section class="page" style="padding-top:8px;">
