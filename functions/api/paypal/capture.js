@@ -47,12 +47,14 @@ export async function onRequestGet({ request, env }) {
   }
 
   // 4. 记账 + 升级套餐
+  // 顺手存下捕获 ID：退款事件有时只带捕获 ID 不带订单号，靠它反查
+  const captureId =
+    result.data?.purchase_units?.[0]?.payments?.captures?.[0]?.id || null;
   const now = new Date().toISOString();
   await env.DB.batch([
-    env.DB.prepare(`UPDATE orders SET status = 'captured', captured_at = ? WHERE id = ?`).bind(
-      now,
-      orderId
-    ),
+    env.DB.prepare(
+      `UPDATE orders SET status = 'captured', captured_at = ?, capture_id = ? WHERE id = ?`
+    ).bind(now, captureId, orderId),
     env.DB.prepare(`UPDATE users SET plan = 'pro', plan_since = ? WHERE id = ?`).bind(
       now,
       row.user_id
