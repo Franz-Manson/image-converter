@@ -15,7 +15,7 @@ export async function onRequestGet({ request, env }) {
   if (!token) return json({ user: null });
 
   const row = await env.DB.prepare(
-    `SELECT u.id, u.email, u.name, u.picture, s.expires_at
+    `SELECT u.id, u.email, u.name, u.picture, u.plan, s.expires_at
        FROM sessions s JOIN users u ON u.id = s.user_id
       WHERE s.token = ?`
   )
@@ -35,6 +35,7 @@ export async function onRequestGet({ request, env }) {
       email: row.email,
       name: row.name,
       picture: row.picture,
+      plan: row.plan || "free",
     },
   });
 }

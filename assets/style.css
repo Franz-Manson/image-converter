@@ -311,3 +311,57 @@ footer nav { display: flex; gap: 16px; flex-wrap: wrap; }
   #auth-slot { padding-left: 0; border-left: 0; }
   .auth-name { display: none; }
 }
+
+/* ---- 定价页增强 ---- */
+.badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #ecfdf5;
+  color: var(--ok);
+  font-size: 11px;
+  font-weight: 600;
+  vertical-align: middle;
+}
+.price-was {
+  margin: -8px 0 12px;
+  font-size: 12px;
+  color: var(--muted);
+  text-decoration: line-through;
+}
+.plan-note {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+}
+.plan button.buy {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+.plan button.buy:hover:not(:disabled) {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+}
+.plan button.buy:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+}
+.plan button.owned {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+  color: var(--ok);
+}
+
+.paid-banner {
+  margin: 20px 0 0;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  border: 1px solid transparent;
+}
+.paid-banner.ok  { background: #ecfdf5; border-color: #a7f3d0; color: #065f46; }
+.paid-banner.bad { background: #fef2f2; border-color: #fecaca; color: #991b1b; }

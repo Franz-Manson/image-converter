@@ -26,7 +26,9 @@
 
 <main class="wrap page">
   <h1>Pricing</h1>
-  <p>Converting a single image is free and stays free. Pro exists for people who do this every day.</p>
+  <p>Converting one image is free forever. Pro is a one-time purchase for people who do this every day — no subscription, no renewal.</p>
+
+  <div id="paid-banner" class="paid-banner" hidden></div>
 
   <div class="plans">
     <div class="plan">
@@ -36,31 +38,47 @@
         <li>One image at a time</li>
         <li>PNG, JPG, WEBP output</li>
         <li>Quality and resize control</li>
-        <li>No watermark, no account</li>
+        <li>No watermark</li>
         <li>Files up to 25 MB</li>
       </ul>
-      <button disabled>Current plan</button>
+      <button disabled id="free-plan-btn">Current plan</button>
     </div>
 
     <div class="plan featured">
-      <h3>Pro</h3>
-      <div class="price">$6 <small>/ month</small></div>
+      <h3>Pro <span class="badge">Early bird</span></h3>
+      <div class="price">$9 <small>one-time</small></div>
+      <div class="price-was">$19 after launch</div>
       <ul>
-        <li>Batch convert up to 100 images</li>
+        <li><b>Batch convert up to 20 images</b></li>
         <li>Files up to 100 MB</li>
         <li>Keep EXIF and colour profile</li>
         <li>Save presets for repeat jobs</li>
+        <li>Every future Pro feature</li>
+      </ul>
+      <button id="buy-pro" class="buy">Buy Pro — $9</button>
+      <div class="plan-note">One payment. No subscription.</div>
+    </div>
+
+    <div class="plan">
+      <h3>Studio</h3>
+      <div class="price">$29 <small>one-time</small></div>
+      <ul>
+        <li>Unlimited batch size</li>
         <li>Priority support</li>
+        <li>Early access to new tools</li>
       </ul>
       <button disabled>Coming soon</button>
     </div>
   </div>
 
-  <h2>Why Pro is not on sale yet</h2>
-  <p>We are still building the batch engine and testing it on large camera files. Rather than sell something half finished, Pro will open once batch conversion survives real-world files. Free stays free — nothing that works today will move behind a paywall.</p>
+  <h2>Why one payment instead of a subscription</h2>
+  <p>Converting images is something you do in bursts — a batch before a launch, then nothing for two weeks. A monthly fee for that is unfair. Pay once, keep it.</p>
 
-  <h2>Will there be a lifetime option?</h2>
-  <p>Probably. One-time purchase suits a utility like this better than a subscription. It will be announced on this page first.</p>
+  <h2>Can I get a refund?</h2>
+  <p>If Pro does not do what this page says, write to <a href="mailto:hello@imageshift.shop">hello@imageshift.shop</a> within 14 days and you get your money back, no questions.</p>
+
+  <h2>What happens to my files?</h2>
+  <p>Nothing leaves your device. Pro unlocks batch processing in the browser, not a server. Your images are never uploaded, so we cannot see or keep them.</p>
 
   <div class="ad-slot">Advertisement</div>
 </main>
@@ -77,5 +95,6 @@
   </div>
 </footer>
 
+<script src="/assets/pricing.js" defer></script>
 </body>
 </html>
